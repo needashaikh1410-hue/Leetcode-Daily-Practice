@@ -1,51 +1,59 @@
-/**
- * Definition for singly-linked list.
- * struct ListNode {
- *     int val;
- *     ListNode *next;
- *     ListNode() : val(0), next(nullptr) {}
- *     ListNode(int x) : val(x), next(nullptr) {}
- *     ListNode(int x, ListNode *next) : val(x), next(next) {}
- * };
- */
-class Solution {
-private:
-ListNode* merge2sortedLL(ListNode* l1,ListNode*l2){
-    ListNode* dummy=new ListNode(0);
-    ListNode *tail=dummy;
-    while(l1!=nullptr&& l2!=nullptr){
-        if(l1->val<=l2->val){
-            tail->next=l1;
-            l1=l1->next;
-        }
-        else{
-            tail->next=l2;
-            l2=l2->next;
-        }
-        tail=tail->next;
-    }
+// Merge K Sorted Linked Lists using a Min-Heap (Priority Queue of Size K)
+// Time Complexity: O(N log K) — Where N is total nodes across all K lists; each node is pushed and popped once.
+// Auxiliary Space Complexity: O(K) — Min-Heap holds at most one active node per list (K elements max).
 
-    if(l1!=nullptr){
-        tail->next=l1;
+#include <queue>
+#include <utility>
+#include <vector>
+using namespace std;
+
+/*
+Definition of singly linked list:
+struct ListNode {
+    int val;
+    ListNode *next;
+    ListNode(int data1) {
+        val = data1;
+        next = NULL;
     }
-    
-    else{
-        tail->next=l2;
+    ListNode(int data1, ListNode *next1) {
+        val = data1;
+        next = next1;
     }
-    ListNode* ans=dummy->next;
-    delete dummy;
-    return ans;
-}
+};
+*/
+
+class Solution {
 public:
     ListNode* mergeKLists(vector<ListNode*>& list) {
-         if(list.empty()){
-            return nullptr;
-        }
-        ListNode* head=list[0];
-        for(int i=1;i<list.size();i++){
-            head=merge2sortedLL(head,list[i]);
+        // Min-Heap storing {node->val, node} so the globally smallest active node is always at .top()
+        priority_queue<pair<int, ListNode*>, vector<pair<int, ListNode*>>, greater<pair<int, ListNode*>>> pq;
+
+        // Seed the Min-Heap with the first non-null node from each of the K lists
+        for (int i = 0; i < list.size(); i++) {
+            if (list[i] != nullptr) {
+                pq.push({list[i]->val, list[i]});
+            }
         }
 
-        return head;
+        ListNode* dummy = new ListNode(0);
+        ListNode* temp = dummy;
+
+        // Extract the smallest node, attach it in-place, and push its next node into the heap
+        while (!pq.empty()) {
+            pair<int, ListNode*> node = pq.top();
+            pq.pop();
+
+            temp->next = node.second;
+            temp = temp->next;
+
+            if (node.second->next != nullptr) {
+                pq.push({node.second->next->val, node.second->next});
+            }
+        }
+
+        ListNode* ans = dummy->next;
+        delete dummy; // Free sentinel node to prevent memory leaks
+        return ans;
     }
 };
