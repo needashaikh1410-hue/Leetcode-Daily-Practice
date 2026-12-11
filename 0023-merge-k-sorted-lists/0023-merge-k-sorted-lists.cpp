@@ -10,32 +10,42 @@
  */
 class Solution {
 private:
-    ListNode* convertll(const vector<int> &arr) {
-        if(arr.empty()){
+ListNode* merge2sortedLL(ListNode* l1,ListNode*l2){
+    ListNode* dummy=new ListNode(0);
+    ListNode *tail=dummy;
+    while(l1!=nullptr&& l2!=nullptr){
+        if(l1->val<=l2->val){
+            tail->next=l1;
+            l1=l1->next;
+        }
+        else{
+            tail->next=l2;
+            l2=l2->next;
+        }
+        tail=tail->next;
+    }
+
+    if(l1!=nullptr){
+        tail->next=l1;
+    }
+    
+    else{
+        tail->next=l2;
+    }
+    ListNode* ans=dummy->next;
+    delete dummy;
+    return ans;
+}
+public:
+    ListNode* mergeKLists(vector<ListNode*>& list) {
+         if(list.empty()){
             return nullptr;
         }
-        ListNode* dummy=new ListNode(0);
-        ListNode *tail=dummy;
-        for(int x : arr){
-            tail->next=new ListNode(x);
-            tail=tail->next;
+        ListNode* head=list[0];
+        for(int i=1;i<list.size();i++){
+            head=merge2sortedLL(head,list[i]);
         }
-        ListNode* ans=dummy->next;
-        delete dummy;
-        return ans;
-    }
-public:
-    ListNode* mergeKLists(vector<ListNode*>& head) {
-                vector<int> arr;
-        for(int i=0;i<head.size();i++){
-            ListNode* temp=head[i];
-            while(temp!=nullptr){
-                arr.push_back(temp->val);
-                temp=temp->next;
-            }
-        }
-        sort(arr.begin(),arr.end());
-        ListNode* ans=convertll(arr);
-        return ans;
+
+        return head;
     }
 };
