@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0496-next-greater-element-i) |
 | [0621-task-scheduler](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0621-task-scheduler) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0846-hand-of-straights](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0846-hand-of-straights) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0904-fruit-into-baskets](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0930-binary-subarrays-with-sum) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0621-task-scheduler) |
 | [0704-binary-search](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0735-asteroid-collision) |
+| [0846-hand-of-straights](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0860-lemonade-change) |
 | [0904-fruit-into-baskets](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0904-fruit-into-baskets) |
 | [0907-sum-of-subarray-minimums](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0907-sum-of-subarray-minimums) |
@@ -375,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0621-task-scheduler) |
 | [0678-valid-parenthesis-string](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0678-valid-parenthesis-string) |
+| [0846-hand-of-straights](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0860-lemonade-change) |
 ## Range Minimum/Maximum Query
 |  |
@@ -438,6 +441,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0621-task-scheduler) |
+| [0846-hand-of-straights](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0846-hand-of-straights) |
 | [0912-sort-an-array](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0912-sort-an-array) |
 | [1331-rank-transform-of-an-array](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/1331-rank-transform-of-an-array) |
 ## Quicksort
