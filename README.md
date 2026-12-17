@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0138-copy-list-with-random-pointer](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0138-copy-list-with-random-pointer) |
 | [0206-reverse-linked-list](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0237-delete-node-in-a-linked-list) |
+| [0355-design-twitter](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0355-design-twitter) |
 | [0460-lfu-cache](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0460-lfu-cache) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Math
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0138-copy-list-with-random-pointer](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0138-copy-list-with-random-pointer) |
+| [0355-design-twitter](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0355-design-twitter) |
 | [0424-longest-repeating-character-replacement](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0460-lfu-cache](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0460-lfu-cache) |
 | [0496-next-greater-element-i](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0496-next-greater-element-i) |
@@ -343,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0173-binary-search-tree-iterator](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0232-implement-queue-using-stacks) |
+| [0355-design-twitter](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0355-design-twitter) |
 | [0449-serialize-and-deserialize-bst](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0449-serialize-and-deserialize-bst) |
 | [0460-lfu-cache](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0460-lfu-cache) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0703-kth-largest-element-in-a-stream) |
@@ -403,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0023-merge-k-sorted-lists) |
 | [0239-sliding-window-maximum](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0239-sliding-window-maximum) |
+| [0355-design-twitter](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0355-design-twitter) |
 | [0621-task-scheduler](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0621-task-scheduler) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0912-sort-an-array](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0912-sort-an-array) |
