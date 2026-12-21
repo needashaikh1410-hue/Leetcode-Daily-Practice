@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0088-merge-sorted-array) |
+| [0295-find-median-from-data-stream](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0295-find-median-from-data-stream) |
 | [0344-reverse-string](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0455-assign-cookies) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -345,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0173-binary-search-tree-iterator](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0232-implement-queue-using-stacks) |
+| [0295-find-median-from-data-stream](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0295-find-median-from-data-stream) |
 | [0355-design-twitter](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0355-design-twitter) |
 | [0449-serialize-and-deserialize-bst](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0449-serialize-and-deserialize-bst) |
 | [0460-lfu-cache](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0460-lfu-cache) |
@@ -406,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0023-merge-k-sorted-lists) |
 | [0239-sliding-window-maximum](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0239-sliding-window-maximum) |
+| [0295-find-median-from-data-stream](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0295-find-median-from-data-stream) |
 | [0355-design-twitter](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0355-design-twitter) |
 | [0621-task-scheduler](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0621-task-scheduler) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0703-kth-largest-element-in-a-stream) |
@@ -417,6 +420,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Data Stream
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0901-online-stock-span](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0901-online-stock-span) |
 ## Doubly-Linked List
@@ -442,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0088-merge-sorted-array) |
+| [0295-find-median-from-data-stream](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0295-find-median-from-data-stream) |
 | [0435-non-overlapping-intervals](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0621-task-scheduler) |
