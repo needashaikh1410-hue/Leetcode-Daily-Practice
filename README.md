@@ -172,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0135-candy](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0136-single-number) |
+| [0200-number-of-islands](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0204-count-primes) |
 | [0216-combination-sum-iii](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0216-combination-sum-iii) |
 | [0239-sliding-window-maximum](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0239-sliding-window-maximum) |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0200-number-of-islands) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0449-serialize-and-deserialize-bst](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0449-serialize-and-deserialize-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0543-diameter-of-binary-tree) |
@@ -246,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0085-maximal-rectangle) |
+| [0200-number-of-islands](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0240-search-a-2d-matrix-ii) |
 ## Algorithm X
 |  |
@@ -539,6 +542,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0200-number-of-islands) |
 | [0449-serialize-and-deserialize-bst](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0449-serialize-and-deserialize-bst) |
 | [0547-number-of-provinces](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -619,6 +623,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0547-number-of-provinces) |
 ## Graph Theory
 |  |
