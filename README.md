@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0435-non-overlapping-intervals](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0509-fibonacci-number) |
+| [0542-01-matrix](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0542-01-matrix) |
 | [0650-2-keys-keyboard](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0650-2-keys-keyboard) |
 | [0678-valid-parenthesis-string](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0678-valid-parenthesis-string) |
 | [0907-sum-of-subarray-minimums](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0907-sum-of-subarray-minimums) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0503-next-greater-element-ii) |
+| [0542-01-matrix](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0542-01-matrix) |
 | [0621-task-scheduler](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0621-task-scheduler) |
 | [0704-binary-search](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0733-flood-fill) |
@@ -253,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0240-search-a-2d-matrix-ii) |
+| [0542-01-matrix](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0994-rotting-oranges) |
 ## Algorithm X
@@ -549,6 +552,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0200-number-of-islands) |
 | [0449-serialize-and-deserialize-bst](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0449-serialize-and-deserialize-bst) |
+| [0542-01-matrix](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/needashaikh1410-hue/Leetcode-Daily-Practice/tree/master/0662-maximum-width-of-binary-tree) |
